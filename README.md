@@ -23,6 +23,9 @@ framework). The whole game is drawn as a character grid inside the terminal.
 | `Q` | quit |
 | `R` | back to the menu after game over |
 
+The ship is 3 characters wide and moves in whole ship-widths: one tap moves
+exactly one cell.
+
 ## Structure
 
     main.py          entry point: enables ANSI escapes, starts Game
